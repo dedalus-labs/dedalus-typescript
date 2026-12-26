@@ -163,8 +163,8 @@ const client = new Dedalus({
 | `defaultQuery` | `Record<string, string \| undefined>` | - | Query parameters sent with every request. |
 | `fetchOptions` | `RequestInit` | - | Additional fetch options sent with every request. |
 | `fetch` | `Fetch` | - | Custom fetch implementation. |
-| `logLevel` | `"off" \| "error" \| "warn" \| "info" \| "debug" \| null` | `process.env["DEDALUS_LOG"]` | Controls request and retry debug logging. |
-| `logger` | `Logger \| null` | `console` | Custom logger implementation. |
+| `logLevel` | `"off" \| "error" \| "warn" \| "info" \| "debug"` | `process.env["DEDALUS_LOG"]` | Controls request and retry debug logging. |
+| `logger` | `Logger` | `console` | Custom logger implementation. |
 
 <br />
 
@@ -210,7 +210,7 @@ const page = await client.machines.list();
 
 - Set `logLevel: "debug"` to log request URLs, options, response status, response headers, and retry attempts.
 - Pass a custom `logger` to route logs into your own observability pipeline.
-- Set `logLevel: null` to disable environment-driven logging.
+- Set `logLevel: "off"` to disable environment-driven logging.
 
 <br />
 
